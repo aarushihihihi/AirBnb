@@ -1,8 +1,8 @@
 {
 
-  "engines":{
-    "node":"18.19.1"
-  },
+"engines": {
+  "node": "24.x"
+},
   "name": "airbnb_project",
   "version": "1.0.0",
   "description": "",
