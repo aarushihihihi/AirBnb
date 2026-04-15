@@ -1,0 +1,93 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+
+    <div class="row">
+
+        <div class="col-8 offset-2">
+
+<h1 class="mt-3">Create New Listing</h1>
+    <form method="post" action="/listings/new"  class="needs-validation"  novalidate enctype="multipart/form-data">
+
+
+        <div class="mb-3">
+
+            <label for="title" class="form-label">Title </label>
+            
+            
+            <input placeholder="Enter title" name="listing[title]" class="form-control" required/>
+
+
+<div class="valid-feedback">
+Title looks good
+</div>
+
+
+        </div>
+
+        <div class="mb-3">
+
+
+<label for="description" class="form-label">Description</label>
+
+
+    <textarea name="listing[description]" placeholder="Add description" class="form-control"></textarea>
+
+</div>
+
+
+        <div class="mb-3">
+
+    <label for="image" class="form-label">   Image </label>
+    
+    
+    <input name="listing[image]" placeholder="Enter image url/link" type="file" class="form-control" required/>
+</div>
+
+
+
+<div class="row">
+
+        <div class="mb-3 col-md-4">
+
+    
+    
+    <label for="price" class="form-label">Price</label>
+    
+    
+    
+    <input placeholder="Add price" name="listing[price]" type="number" class="form-control" required/>
+    
+</div>
+
+        <div class="mb-3 col-8">
+
+    
+    <label for="country" class="form-label">Country</label>
+    
+    
+    
+    <input name="listing[country]" placeholder="Enter country" class="form-control"/>
+</div>
+
+
+</div>
+
+
+        <div class="mb-3">
+
+    
+    <label for="location" class="form-label">  Location  </label>
+    
+    <input name="listing[location]" placeholder="Enter location" class="form-control"/>
+</div>
+
+</br></br>
+    <button class="btn btn-dark add-btn mt-3 mb-3">Add </button>
+
+    </form>
+        </div>
+
+        </div>
+
+
+</body>
